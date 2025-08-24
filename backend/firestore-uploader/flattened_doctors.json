@@ -1,0 +1,434 @@
+[
+  {
+    "doctor": "Dr Sneha Joshi",
+    "specialization": "General Physician",
+    "phone": "+91-9812345670",
+    "hospital": "Apollo Hospitals",
+    "address": "Mumbai Maharashtra",
+    "experience": 6,
+    "email": "general.physician@mumbai.com"
+  },
+  {
+    "doctor": "Dr Sneha Joshi",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9934567892",
+    "hospital": "Fortis Health",
+    "address": "Ahmedabad Gujarat",
+    "experience": 7,
+    "email": "infectious.specialist@ahmedabad.com"
+  },
+  {
+    "doctor": "Dr Amit Sharma",
+    "specialization": "General Physician",
+    "phone": "+91-9823456781",
+    "hospital": "Wellness Point",
+    "address": "Pune Maharashtra",
+    "experience": 8,
+    "email": "general.physician@pune.com"
+  },
+  {
+    "doctor": "Dr Amit Sharma",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9945678903",
+    "hospital": "Apollo Hospitals",
+    "address": "Delhi Delhi",
+    "experience": 10,
+    "email": "infectious.specialist@delhi.com"
+  },
+  {
+    "doctor": "Dr Rahul Verma",
+    "specialization": "General Physician",
+    "phone": "+91-9834567892",
+    "hospital": "City Medical Center",
+    "address": "Delhi Delhi",
+    "experience": 10,
+    "email": "general.physician@delhi.com"
+  },
+  {
+    "doctor": "Dr Neha Patel",
+    "specialization": "General Physician",
+    "phone": "+91-9845678903",
+    "hospital": "Fortis Health",
+    "address": "Ahmedabad Gujarat",
+    "experience": 7,
+    "email": "general.physician@ahmedabad.com"
+  },
+  {
+    "doctor": "Dr Ravi Khan",
+    "specialization": "General Physician",
+    "phone": "+91-9856789014",
+    "hospital": "Medilife Center",
+    "address": "Bangalore Karnataka",
+    "experience": 9,
+    "email": "general.physician@bangalore.com"
+  },
+  {
+    "doctor": "Dr Karan Joshi",
+    "specialization": "General Physician",
+    "phone": "+91-9867890125",
+    "hospital": "Care Clinic",
+    "address": "Hyderabad Telangana",
+    "experience": 5,
+    "email": "general.physician@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Anjali Gupta",
+    "specialization": "Neurologist",
+    "phone": "+91-9878901236",
+    "hospital": "City Medical Center",
+    "address": "Pune Maharashtra",
+    "experience": 11,
+    "email": "neurologist.neurologist@pune.com"
+  },
+  {
+    "doctor": "Dr Anjali Gupta",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9956789014",
+    "hospital": "City Medical Center",
+    "address": "Pune Maharashtra",
+    "experience": 8,
+    "email": "infectious.specialist@pune.com"
+  },
+  {
+    "doctor": "Dr Anjali Gupta",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9190123458",
+    "hospital": "Apollo Hospitals",
+    "address": "Pune Maharashtra",
+    "experience": 10,
+    "email": "infectious.specialist@pune.com"
+  },
+  {
+    "doctor": "Dr Yash Reddy",
+    "specialization": "Neurologist",
+    "phone": "+91-9889012347",
+    "hospital": "Apollo Hospitals",
+    "address": "Chennai Tamil Nadu",
+    "experience": 6,
+    "email": "neurologist.neurologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Sneha Kapoor",
+    "specialization": "Neurologist",
+    "phone": "+91-9890123458",
+    "hospital": "Fortis Health",
+    "address": "Delhi Delhi",
+    "experience": 8,
+    "email": "neurologist.neurologist@delhi.com"
+  },
+  {
+    "doctor": "Dr Sneha Kapoor",
+    "specialization": "Gastroenterologist",
+    "phone": "+91-9212345670",
+    "hospital": "Medilife Center",
+    "address": "Chennai Tamil Nadu",
+    "experience": 7,
+    "email": "gastroenterologist.gastroenterologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Rahul Khan",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9901234569",
+    "hospital": "Wellness Point",
+    "address": "Mumbai Maharashtra",
+    "experience": 12,
+    "email": "infectious.specialist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Rahul Khan",
+    "specialization": "Psychiatrist",
+    "phone": "+91-9245678903",
+    "hospital": "Apollo Hospitals",
+    "address": "Bangalore Karnataka",
+    "experience": 12,
+    "email": "psychiatrist.psychiatrist@bangalore.com"
+  },
+  {
+    "doctor": "Dr Priya Verma",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9912345670",
+    "hospital": "City Medical Center",
+    "address": "Hyderabad Telangana",
+    "experience": 10,
+    "email": "infectious.specialist@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Priya Verma",
+    "specialization": "Psychiatrist",
+    "phone": "+91-9234567892",
+    "hospital": "Care Clinic",
+    "address": "Delhi Delhi",
+    "experience": 10,
+    "email": "psychiatrist.psychiatrist@delhi.com"
+  },
+  {
+    "doctor": "Dr Karan Patel",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9923456781",
+    "hospital": "Care Clinic",
+    "address": "Kolkata West Bengal",
+    "experience": 9,
+    "email": "infectious.specialist@kolkata.com"
+  },
+  {
+    "doctor": "Dr Karan Patel",
+    "specialization": "Gastroenterologist",
+    "phone": "+91-9201234569",
+    "hospital": "Fortis Health",
+    "address": "Hyderabad Telangana",
+    "experience": 8,
+    "email": "gastroenterologist.gastroenterologist@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Ravi Joshi",
+    "specialization": "Hematologist",
+    "phone": "+91-9967890125",
+    "hospital": "Medilife Center",
+    "address": "Bangalore Karnataka",
+    "experience": 10,
+    "email": "hematologist.hematologist@bangalore.com"
+  },
+  {
+    "doctor": "Dr Priya Khan",
+    "specialization": "Hematologist",
+    "phone": "+91-9978901236",
+    "hospital": "Fortis Health",
+    "address": "Hyderabad Telangana",
+    "experience": 6,
+    "email": "hematologist.hematologist@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Sneha Patel",
+    "specialization": "Hematologist",
+    "phone": "+91-9989012347",
+    "hospital": "Care Clinic",
+    "address": "Mumbai Maharashtra",
+    "experience": 7,
+    "email": "hematologist.hematologist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Karan Verma",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9990123458",
+    "hospital": "City Medical Center",
+    "address": "Chennai Tamil Nadu",
+    "experience": 12,
+    "email": "pulmonologist.pulmonologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Neha Sharma",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9001234569",
+    "hospital": "Apollo Hospitals",
+    "address": "Delhi Delhi",
+    "experience": 9,
+    "email": "pulmonologist.pulmonologist@delhi.com"
+  },
+  {
+    "doctor": "Dr Yash Gupta",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9012345670",
+    "hospital": "Wellness Point",
+    "address": "Pune Maharashtra",
+    "experience": 8,
+    "email": "pulmonologist.pulmonologist@pune.com"
+  },
+  {
+    "doctor": "Dr Yash Gupta",
+    "specialization": "Dermatologist",
+    "phone": "+91-9267890125",
+    "hospital": "Fortis Health",
+    "address": "Ahmedabad Gujarat",
+    "experience": 6,
+    "email": "dermatologist.dermatologist@ahmedabad.com"
+  },
+  {
+    "doctor": "Dr Anjali Joshi",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9023456781",
+    "hospital": "Fortis Health",
+    "address": "Kolkata West Bengal",
+    "experience": 11,
+    "email": "pulmonologist.pulmonologist@kolkata.com"
+  },
+  {
+    "doctor": "Dr Sneha Verma",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9034567892",
+    "hospital": "Medilife Center",
+    "address": "Hyderabad Telangana",
+    "experience": 10,
+    "email": "pulmonologist.pulmonologist@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Sneha Verma",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9167890125",
+    "hospital": "Medilife Center",
+    "address": "Chennai Tamil Nadu",
+    "experience": 10,
+    "email": "pulmonologist.pulmonologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Amit Khan",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9045678903",
+    "hospital": "Apollo Hospitals",
+    "address": "Mumbai Maharashtra",
+    "experience": 9,
+    "email": "pulmonologist.pulmonologist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Rahul Patel",
+    "specialization": "Endocrinologist",
+    "phone": "+91-9056789014",
+    "hospital": "Care Clinic",
+    "address": "Bangalore Karnataka",
+    "experience": 10,
+    "email": "endocrinologist.endocrinologist@bangalore.com"
+  },
+  {
+    "doctor": "Dr Priya Sharma",
+    "specialization": "Endocrinologist",
+    "phone": "+91-9067890125",
+    "hospital": "City Medical Center",
+    "address": "Ahmedabad Gujarat",
+    "experience": 6,
+    "email": "endocrinologist.endocrinologist@ahmedabad.com"
+  },
+  {
+    "doctor": "Dr Yash Joshi",
+    "specialization": "Endocrinologist",
+    "phone": "+91-9078901236",
+    "hospital": "Wellness Point",
+    "address": "Pune Maharashtra",
+    "experience": 8,
+    "email": "endocrinologist.endocrinologist@pune.com"
+  },
+  {
+    "doctor": "Dr Yash Joshi",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9189012347",
+    "hospital": "Care Clinic",
+    "address": "Mumbai Maharashtra",
+    "experience": 11,
+    "email": "infectious.specialist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Neha Verma",
+    "specialization": "Cardiologist",
+    "phone": "+91-9089012347",
+    "hospital": "Fortis Health",
+    "address": "Mumbai Maharashtra",
+    "experience": 12,
+    "email": "cardiologist.cardiologist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Karan Gupta",
+    "specialization": "Cardiologist",
+    "phone": "+91-9090123458",
+    "hospital": "Medilife Center",
+    "address": "Chennai Tamil Nadu",
+    "experience": 7,
+    "email": "cardiologist.cardiologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Anjali Reddy",
+    "specialization": "Cardiologist",
+    "phone": "+91-9101234569",
+    "hospital": "Apollo Hospitals",
+    "address": "Delhi Delhi",
+    "experience": 9,
+    "email": "cardiologist.cardiologist@delhi.com"
+  },
+  {
+    "doctor": "Dr Sneha Sharma",
+    "specialization": "Rheumatologist",
+    "phone": "+91-9112345670",
+    "hospital": "City Medical Center",
+    "address": "Pune Maharashtra",
+    "experience": 11,
+    "email": "rheumatologist.rheumatologist@pune.com"
+  },
+  {
+    "doctor": "Dr Sneha Sharma",
+    "specialization": "Psychiatrist",
+    "phone": "+91-9256789014",
+    "hospital": "Wellness Point",
+    "address": "Pune Maharashtra",
+    "experience": 9,
+    "email": "psychiatrist.psychiatrist@pune.com"
+  },
+  {
+    "doctor": "Dr Rahul Kapoor",
+    "specialization": "Rheumatologist",
+    "phone": "+91-9123456781",
+    "hospital": "Fortis Health",
+    "address": "Hyderabad Telangana",
+    "experience": 10,
+    "email": "rheumatologist.rheumatologist@hyderabad.com"
+  },
+  {
+    "doctor": "Dr Priya Joshi",
+    "specialization": "Rheumatologist",
+    "phone": "+91-9134567892",
+    "hospital": "Care Clinic",
+    "address": "Bangalore Karnataka",
+    "experience": 8,
+    "email": "rheumatologist.rheumatologist@bangalore.com"
+  },
+  {
+    "doctor": "Dr Neha Khan",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9145678903",
+    "hospital": "Apollo Hospitals",
+    "address": "Ahmedabad Gujarat",
+    "experience": 6,
+    "email": "pulmonologist.pulmonologist@ahmedabad.com"
+  },
+  {
+    "doctor": "Dr Neha Khan",
+    "specialization": "Dermatologist",
+    "phone": "+91-9278901236",
+    "hospital": "City Medical Center",
+    "address": "Chennai Tamil Nadu",
+    "experience": 7,
+    "email": "dermatologist.dermatologist@chennai.com"
+  },
+  {
+    "doctor": "Dr Amit Patel",
+    "specialization": "Pulmonologist",
+    "phone": "+91-9156789014",
+    "hospital": "Wellness Point",
+    "address": "Mumbai Maharashtra",
+    "experience": 7,
+    "email": "pulmonologist.pulmonologist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Ravi Sharma",
+    "specialization": "Infectious Disease Specialist",
+    "phone": "+91-9178901236",
+    "hospital": "City Medical Center",
+    "address": "Delhi Delhi",
+    "experience": 9,
+    "email": "infectious.specialist@delhi.com"
+  },
+  {
+    "doctor": "Dr Neha Joshi",
+    "specialization": "Gastroenterologist",
+    "phone": "+91-9223456781",
+    "hospital": "City Medical Center",
+    "address": "Mumbai Maharashtra",
+    "experience": 9,
+    "email": "gastroenterologist.gastroenterologist@mumbai.com"
+  },
+  {
+    "doctor": "Dr Amit Verma",
+    "specialization": "Dermatologist",
+    "phone": "+91-9289012347",
+    "hospital": "Medilife Center",
+    "address": "Mumbai Maharashtra",
+    "experience": 8,
+    "email": "dermatologist.dermatologist@mumbai.com"
+  }
+]

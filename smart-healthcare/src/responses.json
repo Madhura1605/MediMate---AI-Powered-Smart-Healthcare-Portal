@@ -1,0 +1,27 @@
+{
+  "symptom": {
+    "en": "To check your symptoms, go to the AI Symptom Checker.",
+    "hi": "अपने लक्षणों की जांच के लिए AI लक्षण चेकर पर जाएं।",
+    "mr": "लक्षण तपासण्यासाठी AI लक्षण तपासणीवर जा."
+  },
+  "profile": {
+    "en": "Your profile can be accessed from the dashboard top right.",
+    "hi": "आपकी प्रोफ़ाइल डैशबोर्ड के ऊपर दाएं कोने में है।",
+    "mr": "तुमची प्रोफाइल डॅशबोर्डच्या वरच्या उजव्या कोपर्‍यात आहे."
+  },
+  "risk": {
+    "en": "The AI Disease Risk Predictor gives you medical tips based on symptoms.",
+    "hi": "AI रोग जोखिम भविष्यवक्ता लक्षणों के आधार पर चिकित्सा सुझाव देता है।",
+    "mr": "AI रोग धोका अंदाजक लक्षणांवर आधारित वैद्यकीय सल्ला देतो."
+  },
+  "settings": {
+    "en": "Settings let you change language and enable dark mode.",
+    "hi": "सेटिंग्स में आप भाषा बदल सकते हैं और डार्क मोड चालू कर सकते हैं।",
+    "mr": "सेटिंग्जमध्ये तुम्ही भाषा बदलू शकता आणि डार्क मोड सुरू करू शकता."
+  },
+  "emergency": {
+    "en": "Use the Emergency Help System for location-based SOS alerts.",
+    "hi": "स्थान-आधारित SOS अलर्ट के लिए आपातकालीन सहायता प्रणाली का उपयोग करें।",
+    "mr": "स्थान आधारित SOS अलर्टसाठी आपत्कालीन सहाय्य प्रणाली वापरा."
+  }
+}

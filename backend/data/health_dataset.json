@@ -1,0 +1,142 @@
+[
+  {
+    "disease": "Common Cold",
+    "keywords": ["cold", "runny nose", "sneezing", "cough"],
+    "description": "A viral infection affecting the nose and throat.",
+    "symptoms": ["Sneezing", "Runny nose", "Sore throat", "Cough", "Mild fever"],
+    "treatment": "Rest, fluids, and over-the-counter cold medications."
+  },
+  {
+    "disease": "Influenza",
+    "keywords": ["flu", "fever", "chills", "body aches"],
+    "description": "A contagious respiratory illness caused by influenza viruses.",
+    "symptoms": ["Fever", "Cough", "Sore throat", "Body aches", "Fatigue"],
+    "treatment": "Antiviral drugs, rest, fluids, and symptom relief medications."
+  },
+  {
+    "disease": "Diabetes",
+    "keywords": ["diabetes", "high sugar", "glucose", "insulin"],
+    "description": "A metabolic disease that causes high blood sugar.",
+    "symptoms": ["Frequent urination", "Increased thirst", "Weight loss", "Fatigue"],
+    "treatment": "Insulin therapy, medications, diet and lifestyle changes."
+  },
+  {
+    "disease": "Hypertension",
+    "keywords": ["high blood pressure", "bp", "hypertension"],
+    "description": "A condition in which blood pressure is consistently too high.",
+    "symptoms": ["Headaches", "Shortness of breath", "Nosebleeds"],
+    "treatment": "Lifestyle changes and antihypertensive medications."
+  },
+  {
+    "disease": "Asthma",
+    "keywords": ["asthma", "wheezing", "short breath", "breathlessness"],
+    "description": "A chronic condition that narrows and inflames airways.",
+    "symptoms": ["Wheezing", "Shortness of breath", "Chest tightness", "Coughing"],
+    "treatment": "Inhalers, avoiding triggers, and medications."
+  },
+  {
+    "disease": "Pneumonia",
+    "keywords": ["pneumonia", "lung infection", "chest pain", "cough mucus"],
+    "description": "An infection that inflames the air sacs in one or both lungs.",
+    "symptoms": ["Cough with mucus", "Fever", "Chest pain", "Shortness of breath"],
+    "treatment": "Antibiotics (if bacterial), rest, fluids, and oxygen therapy."
+  },
+  {
+    "disease": "Bronchitis",
+    "keywords": ["bronchitis", "cough mucus", "chest cold"],
+    "description": "Inflammation of the bronchial tubes in the lungs.",
+    "symptoms": ["Persistent cough", "Mucus", "Fatigue", "Mild fever"],
+    "treatment": "Rest, fluids, cough suppressants, and bronchodilators."
+  },
+  {
+    "disease": "COVID-19",
+    "keywords": ["covid", "coronavirus", "sars-cov-2", "loss smell"],
+    "description": "A contagious viral infection caused by the SARS-CoV-2 virus.",
+    "symptoms": ["Fever", "Cough", "Loss of taste/smell", "Fatigue", "Breathing difficulty"],
+    "treatment": "Supportive care, antivirals, oxygen, and isolation."
+  },
+  {
+    "disease": "Tuberculosis",
+    "keywords": ["tb", "tuberculosis", "cough blood", "lung disease"],
+    "description": "A serious infectious disease affecting mainly the lungs.",
+    "symptoms": ["Chronic cough", "Coughing blood", "Night sweats", "Weight loss"],
+    "treatment": "Antibiotic regimen for 6–9 months."
+  },
+  {
+    "disease": "Malaria",
+    "keywords": ["malaria", "mosquito", "fever chills"],
+    "description": "A parasitic infection transmitted by Anopheles mosquitoes.",
+    "symptoms": ["Fever", "Chills", "Sweating", "Vomiting"],
+    "treatment": "Antimalarial medications like chloroquine or artemisinin."
+  },
+  {
+    "disease": "Dengue",
+    "keywords": ["dengue", "mosquito bite", "joint pain", "rash"],
+    "description": "A viral disease spread by Aedes mosquitoes.",
+    "symptoms": ["High fever", "Severe headache", "Joint pain", "Skin rash"],
+    "treatment": "Fluid intake, pain relievers (avoid aspirin), and rest."
+  },
+  {
+    "disease": "Chikungunya",
+    "keywords": ["chikungunya", "mosquito", "joint swelling"],
+    "description": "A viral infection transmitted by mosquitoes causing joint pain.",
+    "symptoms": ["Joint pain", "Swelling", "Fever", "Fatigue"],
+    "treatment": "Pain relievers, fluids, and rest."
+  },
+  {
+    "disease": "Typhoid",
+    "keywords": ["typhoid", "salmonella", "contaminated food"],
+    "description": "A bacterial infection spread through contaminated food and water.",
+    "symptoms": ["Fever", "Stomach pain", "Diarrhea or constipation"],
+    "treatment": "Antibiotics and hydration therapy."
+  },
+  {
+    "disease": "Hepatitis A",
+    "keywords": ["hepatitis a", "liver infection", "jaundice", "fecal oral"],
+    "description": "A viral liver disease spread through contaminated food/water.",
+    "symptoms": ["Jaundice", "Fatigue", "Abdominal pain", "Dark urine"],
+    "treatment": "Rest, hydration, and avoiding alcohol. Usually self-limiting."
+  },
+  {
+    "disease": "Migraine",
+    "keywords": ["migraine", "headache", "light sensitive", "throbbing"],
+    "description": "A neurological condition causing intense headaches.",
+    "symptoms": ["Throbbing headache", "Nausea", "Sensitivity to light/sound"],
+    "treatment": "Pain relievers, triptans, rest in dark room."
+  },
+  {
+    "disease": "Chickenpox",
+    "keywords": ["chickenpox", "varicella", "rash", "itching"],
+    "description": "A contagious disease causing itchy skin rash and blisters.",
+    "symptoms": ["Itchy rash", "Fever", "Fatigue"],
+    "treatment": "Calamine lotion, antihistamines, rest."
+  },
+  {
+    "disease": "Measles",
+    "keywords": ["measles", "rash", "koplik", "fever"],
+    "description": "A highly contagious viral disease with rash and fever.",
+    "symptoms": ["High fever", "Cough", "Rash", "Runny nose"],
+    "treatment": "Supportive care, Vitamin A, hydration."
+  },
+  {
+    "disease": "Urinary Tract Infection",
+    "keywords": ["uti", "urine pain", "frequent urination"],
+    "description": "An infection in any part of the urinary system.",
+    "symptoms": ["Burning during urination", "Frequent urge", "Cloudy urine"],
+    "treatment": "Antibiotics and hydration."
+  },
+  {
+    "disease": "Arthritis",
+    "keywords": ["arthritis", "joint pain", "swelling"],
+    "description": "Inflammation of joints causing pain and stiffness.",
+    "symptoms": ["Joint pain", "Stiffness", "Reduced mobility"],
+    "treatment": "NSAIDs, physiotherapy, lifestyle changes."
+  },
+  {
+    "disease": "Depression",
+    "keywords": ["depression", "sadness", "mental health"],
+    "description": "A mood disorder with persistent sadness and loss of interest.",
+    "symptoms": ["Persistent sadness", "Fatigue", "Sleep issues", "Loss of interest"],
+    "treatment": "Therapy, antidepressants, lifestyle changes."
+  } 
+]
